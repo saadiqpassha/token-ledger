@@ -1,0 +1,43 @@
+{
+  "synced": "2026-07-15",
+  "source": "Manual baseline reconciled against vendor pricing pages and cross-checked aggregators. Auto-refreshed weekly by .github/workflows/update-pricing.yml where possible.",
+  "models": [
+    { "id": "gpt41nano", "provider": "OpenAI", "name": "GPT-4.1 Nano", "tier": "Small", "type": "Chatbot", "in": 0.10, "out": 0.40, "ctx": "1M", "open": false, "note": "Cheapest capable OpenAI model. Routing, extraction, classification." },
+    { "id": "gpt5mini", "provider": "OpenAI", "name": "GPT-5 Mini", "tier": "Small", "type": "Both", "in": 0.25, "out": 2.00, "ctx": "400K", "open": false, "note": "Budget reasoning for lightweight agents." },
+    { "id": "gpt41mini", "provider": "OpenAI", "name": "GPT-4.1 Mini", "tier": "Medium", "type": "Chatbot", "in": 0.40, "out": 1.60, "ctx": "1M", "open": false, "note": "Best value for general production chat." },
+    { "id": "gpt5", "provider": "OpenAI", "name": "GPT-5", "tier": "Medium", "type": "Both", "in": 1.25, "out": 10.00, "ctx": "400K", "open": false, "note": "Unified reasoning + chat flagship-lite." },
+    { "id": "o4mini", "provider": "OpenAI", "name": "o4-mini", "tier": "Medium", "type": "Agentic", "in": 1.10, "out": 4.40, "ctx": "200K", "open": false, "note": "Cost-efficient reasoning model for tool-use agents." },
+    { "id": "gpt54", "provider": "OpenAI", "name": "GPT-5.4", "tier": "Enterprise", "type": "Both", "in": 2.50, "out": 15.00, "ctx": "1M", "open": false, "note": "Production flagship, strong agentic tool-calling." },
+    { "id": "gpt55", "provider": "OpenAI", "name": "GPT-5.5", "tier": "Enterprise", "type": "Agentic", "in": 5.00, "out": 30.00, "ctx": "1M", "open": false, "note": "Top-tier frontier reasoning & long-horizon agents." },
+
+    { "id": "haiku45", "provider": "Anthropic", "name": "Claude Haiku 4.5", "tier": "Small", "type": "Chatbot", "in": 1.00, "out": 5.00, "ctx": "200K", "open": false, "note": "Fastest current Claude, near-frontier quality per dollar." },
+    { "id": "sonnet5", "provider": "Anthropic", "name": "Claude Sonnet 5", "tier": "Medium", "type": "Both", "in": 2.00, "out": 10.00, "ctx": "1M", "open": false, "note": "Intro pricing through Aug 31, 2026 (standard $3/$15 after). Default for coding & agents." },
+    { "id": "opus48", "provider": "Anthropic", "name": "Claude Opus 4.8", "tier": "Enterprise", "type": "Agentic", "in": 5.00, "out": 25.00, "ctx": "1M", "open": false, "note": "Complex reasoning, high-autonomy agentic coding." },
+    { "id": "fable5", "provider": "Anthropic", "name": "Claude Fable 5", "tier": "Enterprise", "type": "Agentic", "in": 10.00, "out": 50.00, "ctx": "1M", "open": false, "note": "Frontier Mythos-class model for the hardest agent loops." },
+
+    { "id": "flashlite", "provider": "Google", "name": "Gemini 2.5 Flash-Lite", "tier": "Small", "type": "Chatbot", "in": 0.10, "out": 0.40, "ctx": "1M", "open": false, "note": "Google's cheapest tier — tagging, routing, moderation." },
+    { "id": "flash", "provider": "Google", "name": "Gemini 2.5 Flash", "tier": "Medium", "type": "Both", "in": 0.30, "out": 2.50, "ctx": "1M", "open": false, "note": "Workhorse: strong quality, an order below Pro on output." },
+    { "id": "gproF", "provider": "Google", "name": "Gemini 2.5 Pro", "tier": "Medium", "type": "Agentic", "in": 1.25, "out": 10.00, "ctx": "2M", "open": false, "note": "High-accuracy reasoning, largest context of the majors." },
+    { "id": "g3pro", "provider": "Google", "name": "Gemini 3 Pro", "tier": "Enterprise", "type": "Agentic", "in": 2.00, "out": 12.00, "ctx": "1M", "open": false, "note": "Google's current flagship, native grounding & tools." },
+
+    { "id": "grok41fast", "provider": "xAI", "name": "Grok 4.1 Fast", "tier": "Small", "type": "Both", "in": 0.20, "out": 0.50, "ctx": "2M", "open": false, "note": "Cheapest frontier-adjacent API available; largest context window in the industry." },
+    { "id": "grok420", "provider": "xAI", "name": "Grok 4.20", "tier": "Enterprise", "type": "Agentic", "in": 2.00, "out": 6.00, "ctx": "2M", "open": false, "note": "Current xAI flagship, native X/web search grounding, multi-agent mode." },
+
+    { "id": "commandr7b", "provider": "Cohere", "name": "Command R7B", "tier": "Small", "type": "Chatbot", "in": 0.0375, "out": 0.15, "ctx": "128K", "open": false, "note": "One of the cheapest production APIs from any lab. Classification, routing." },
+    { "id": "commandr", "provider": "Cohere", "name": "Command R", "tier": "Small", "type": "Both", "in": 0.15, "out": 0.60, "ctx": "128K", "open": false, "note": "RAG-optimized mid-tier, strong grounded/cited responses." },
+    { "id": "commandrplus", "provider": "Cohere", "name": "Command R+ / A", "tier": "Medium", "type": "Agentic", "in": 2.50, "out": 10.00, "ctx": "256K", "open": false, "note": "Cohere's enterprise-RAG and agentic flagship." },
+
+    { "id": "novamicro", "provider": "Amazon", "name": "Nova Micro", "tier": "Small", "type": "Chatbot", "in": 0.035, "out": 0.14, "ctx": "128K", "open": false, "note": "Cheapest proprietary model tracked here — text-only, high-volume tasks." },
+    { "id": "novalite", "provider": "Amazon", "name": "Nova Lite", "tier": "Small", "type": "Both", "in": 0.06, "out": 0.24, "ctx": "300K", "open": false, "note": "Low-cost multimodal Bedrock option." },
+
+    { "id": "deepseek", "provider": "DeepSeek", "name": "DeepSeek V4 Flash", "tier": "Small", "type": "Both", "in": 0.14, "out": 0.28, "ctx": "1M", "open": true, "note": "Open-weight, lab-hosted API. Replaces the V3/R1 aliases being retired ~Jul 24, 2026." },
+
+    { "id": "llama8bgroq", "provider": "Meta (via Groq)", "name": "Llama 3.1 8B Instant", "tier": "Small", "type": "Chatbot", "in": 0.05, "out": 0.08, "ctx": "128K", "open": true, "note": "Open-weight, LPU-hosted for very low latency. Cheapest capable open model here." },
+    { "id": "llama70groq", "provider": "Meta (via Groq)", "name": "Llama 3.3 70B", "tier": "Small", "type": "Both", "in": 0.59, "out": 0.79, "ctx": "128K", "open": true, "note": "Open-weight flagship Llama, fast hosted inference." },
+    { "id": "gptoss120b", "provider": "OpenAI (via Groq, open-weight)", "name": "GPT-OSS 120B", "tier": "Small", "type": "Both", "in": 0.15, "out": 0.60, "ctx": "128K", "open": true, "note": "OpenAI's own open-weight release, self-hostable, run here via fast hosted inference." },
+    { "id": "qwen3_32b", "provider": "Alibaba (via Groq)", "name": "Qwen3 32B", "tier": "Small", "type": "Both", "in": 0.29, "out": 0.59, "ctx": "128K", "open": true, "note": "Open-weight, strong multilingual and structured-output performance." },
+    { "id": "r1distill70b", "provider": "DeepSeek (via Groq)", "name": "DeepSeek R1 Distill Llama 70B", "tier": "Medium", "type": "Agentic", "in": 0.75, "out": 0.99, "ctx": "128K", "open": true, "note": "Open-weight reasoning-distilled model at low-latency hosted speeds." },
+
+    { "id": "mistrallg", "provider": "Mistral", "name": "Mistral Large 2", "tier": "Medium", "type": "Both", "in": 2.00, "out": 6.00, "ctx": "128K", "open": false, "note": "EU-hosted option, solid multilingual agentic use." }
+  ]
+}
